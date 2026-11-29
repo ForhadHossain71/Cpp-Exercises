@@ -14,7 +14,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 |---|---|---|---|---|
 | 1 | 03 Mar 2026 | 01 · Basics | Hello World | [01-hello.cpp](01-basics/01-hello.cpp) |
 | 2 | 29 Nov 2026 | 01 · Basics | Favourite game (cin / cout) | [02-favourite-game.cpp](01-basics/02-favourite-game.cpp) |
-| 3 | 29 Nov 2026 | 02 · Variables | Student info: credit progress + CGPA check | [01-student-info.cpp](02-variables/01-student-info.cpp) |
+| 3 | 29 Nov 2026 | 02 · Variables | Student info: credit progress | [01-student-info.cpp](02-variables/01-student-info.cpp) |
 
 ## Roadmap
 
