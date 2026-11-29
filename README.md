@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 0 / 17 | 2 | 01 · Input/Output & Basics | 🔥 1 day |
+| 1 / 17 | 3 | 02 · Variables, Data Types & Operators | 🔥 1 day |
 
 ## Exercises
 
@@ -14,10 +14,11 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 |---|---|---|---|---|
 | 1 | 03 Mar 2026 | 01 · Basics | Hello World | [01-hello.cpp](01-basics/01-hello.cpp) |
 | 2 | 29 Nov 2026 | 01 · Basics | Favourite game (cin / cout) | [02-favourite-game.cpp](01-basics/02-favourite-game.cpp) |
+| 3 | 29 Nov 2026 | 02 · Variables | Student info: credit progress + CGPA check | [01-student-info.cpp](02-variables/01-student-info.cpp) |
 
 ## Roadmap
 
-- [ ] 01 · Input/output and basics
+- [x] 01 · Input/output and basics
 - [ ] 02 · Variables, data types and operators
 - [ ] 03 · Conditions (if/else, switch)
 - [ ] 04 · Loops
@@ -38,6 +39,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 01-basics/02-favourite-game.cpp -o app
+g++ 02-variables/01-student-info.cpp -o app
 ./app        # Windows: .\app.exe
 ```
