@@ -46,6 +46,7 @@ int main(){
     }
     else{
         cout << "Invalid marks entered!" << endl;
+        return 1;
     }
     return 0;
 }
