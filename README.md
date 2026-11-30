@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 1 / 17 | 3 | 02 · Variables, Data Types & Operators | 🔥 1 day |
+| 2 / 17 | 4 | 03 · Conditions | 🔥 2 days |
 
 ## Exercises
 
@@ -15,11 +15,12 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 | 1 | 03 Mar 2026 | 01 · Basics | Hello World | [01-hello.cpp](01-basics/01-hello.cpp) |
 | 2 | 29 Nov 2026 | 01 · Basics | Favourite game (cin / cout) | [02-favourite-game.cpp](01-basics/02-favourite-game.cpp) |
 | 3 | 29 Nov 2026 | 02 · Variables | Student info: credit progress | [01-student-info.cpp](02-variables/01-student-info.cpp) |
+| 4 | 30 Nov 2026 | 03 · Conditions | Grade checker (marks → grade) | [01-grade-checker.cpp](03-conditions/01-grade-checker.cpp) |
 
 ## Roadmap
 
 - [x] 01 · Input/output and basics
-- [ ] 02 · Variables, data types and operators
+- [x] 02 · Variables, data types and operators
 - [ ] 03 · Conditions (if/else, switch)
 - [ ] 04 · Loops
 - [ ] 05 · Functions
@@ -39,6 +40,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 02-variables/01-student-info.cpp -o app
+g++ 03-conditions/01-grade-checker.cpp -o app
 ./app        # Windows: .\app.exe
 ```
