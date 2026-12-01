@@ -39,6 +39,4 @@ case 7:
 default:
     cout << "Invalid day entered!" << endl;
     break;
-}
-cout << "The day is: " << day << endl;
-}
+}}
