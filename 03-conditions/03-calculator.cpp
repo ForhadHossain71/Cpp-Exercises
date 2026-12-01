@@ -1,18 +1,17 @@
-// Problem: Read an operator (+ - * /) and two numbers, then print the result
+// Problem: Read two numbers and an operator (+ - * /), then print the result
 // Division by zero or an unknown operator -> show an error
-// Topic: switch on char, case '+', static_cast, error exit code
+// Topic: switch on char (op[0] = first character of the string), float() cast, error exit code
 // Note: 'operator' is a C++ keyword, and switch works only with int/char (not string)
 // Date: 2 Dec 2026
 
 #include <iostream>
+#include <string>
 using namespace std;
 int main() {
-    double one_number, two_number;
-    double result;
+    int one_number, two_number;
+    float result;
+    string op;
 
-    char op;
-    cout << "Enter operator (+ - * /): ";
-    cin >> op;
 
     cout << "Enter the first number: ";
     cin >> one_number;
@@ -20,7 +19,9 @@ int main() {
     cout << "Enter the second number: ";
     cin >> two_number;
 
-    switch (op) {
+    cout << "Enter operator (+ - * /): ";
+    cin >> op;
+    switch (op[0]) {
         case '+':
             result = one_number + two_number;
             break;
@@ -32,7 +33,7 @@ int main() {
             break;
         case '/':
             if (two_number != 0) {
-                result = one_number / two_number;
+                result = float(one_number) / two_number;
             } else {
                 cout << "Error: Division by zero!" << endl;
                 return 1; // Exit with error code
@@ -40,8 +41,8 @@ int main() {
             break;
         default:
             cout << "Invalid operation!" << endl;
-            return 1; // Exit with error code
-    }
+            return 1;
+            }
 
     cout << "Result: " << result << endl;
 
