@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 2 / 17 | 4 | 03 · Conditions | 🔥 2 days |
+| 2 / 17 | 5 | 03 · Conditions | 🔥 3 days |
 
 ## Exercises
 
@@ -16,6 +16,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 | 2 | 29 Nov 2026 | 01 · Basics | Favourite game (cin / cout) | [02-favourite-game.cpp](01-basics/02-favourite-game.cpp) |
 | 3 | 29 Nov 2026 | 02 · Variables | Student info: credit progress | [01-student-info.cpp](02-variables/01-student-info.cpp) |
 | 4 | 30 Nov 2026 | 03 · Conditions | Grade checker (marks → grade) | [01-grade-checker.cpp](03-conditions/01-grade-checker.cpp) |
+| 5 | 02 Dec 2026 | 03 · Conditions | Day of the week (switch) | [02-day-of-week.cpp](03-conditions/02-day-of-week.cpp) |
 
 ## Roadmap
 
@@ -40,6 +41,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 03-conditions/01-grade-checker.cpp -o app
+g++ 03-conditions/02-day-of-week.cpp -o app
 ./app        # Windows: .\app.exe
 ```
