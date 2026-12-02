@@ -11,7 +11,7 @@ int main() {
     cout << "Enter number, which you want to multiply: ";
     cin >> n;
     /*
-    for(int i = 0; i <= 10; i++) {
+    for(int i = 1; i <= 10; i++) {
         int sum = n * i;
 
         cout << n << " x " << i << " = "<< n * i <<endl;
@@ -19,13 +19,13 @@ int main() {
 
 
 
-    int i = 0;
+    int i = 1;
     while (i <= 10) {
         cout << n << " x " << i << " = "<< n * i <<endl;
         i ++;
     }
 */
-    int i = 0;
+    int i = 1;
     do{
         cout << n << " x " << i << " = "<< n * i <<endl;
         i++;
