@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 2 / 17 | 6 | 03 · Conditions | 🔥 3 days |
+| 3 / 17 | 7 | 04 · Loops | 🔥 4 days |
 
 ## Exercises
 
@@ -18,12 +18,13 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 | 4 | 30 Nov 2026 | 03 · Conditions | Grade checker (marks → grade) | [01-grade-checker.cpp](03-conditions/01-grade-checker.cpp) |
 | 5 | 02 Dec 2026 | 03 · Conditions | Day of the week (switch) | [02-day-of-week.cpp](03-conditions/02-day-of-week.cpp) |
 | 6 | 02 Dec 2026 | 03 · Conditions | Simple calculator (switch on char) | [03-calculator.cpp](03-conditions/03-calculator.cpp) |
+| 7 | 02 Dec 2026 | 04 · Loops | Loop basics (for, while, do-while) | [01-loop-basics.cpp](04-loops/01-loop-basics.cpp) |
 
 ## Roadmap
 
 - [x] 01 · Input/output and basics
 - [x] 02 · Variables, data types and operators
-- [ ] 03 · Conditions (if/else, switch)
+- [x] 03 · Conditions (if/else, switch)
 - [ ] 04 · Loops
 - [ ] 05 · Functions
 - [ ] 06 · Arrays
@@ -42,6 +43,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 03-conditions/03-calculator.cpp -o app
+g++ 04-loops/01-loop-basics.cpp -o app
 ./app        # Windows: .\app.exe
 ```
