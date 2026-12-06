@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 3 / 17 | 9 | 04 · Loops | 🔥 1 day |
+| 3 / 17 | 10 | 04 · Loops | 🔥 1 day |
 
 ## Exercises
 
@@ -21,6 +21,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 | 7 | 02 Dec 2026 | 04 · Loops | Loop basics (for, while, do-while) | [01-loop-basics.cpp](04-loops/01-loop-basics.cpp) |
 | 8 | 02 Dec 2026 | 04 · Loops | Multiplication table | [02-multiplication-table.cpp](04-loops/02-multiplication-table.cpp) |
 | 9 | 06 Dec 2026 | 04 · Loops | while, break, continue (digits) | [03-while-break-continue.cpp](04-loops/03-while-break-continue.cpp) |
+| 10 | 06 Dec 2026 | 04 · Loops | Sum of digits | [04-sum-of-digits.cpp](04-loops/04-sum-of-digits.cpp) |
 
 ## Roadmap
 
@@ -45,6 +46,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 04-loops/03-while-break-continue.cpp -o app
+g++ 04-loops/04-sum-of-digits.cpp -o app
 ./app        # Windows: .\app.exe
 ```
