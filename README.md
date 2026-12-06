@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 3 / 17 | 9 | 04 · Loops | 🔥 5 days |
+| 3 / 17 | 9 | 04 · Loops | 🔥 1 day |
 
 ## Exercises
 
