@@ -6,7 +6,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 
 | Modules done | Total exercises | Current module | Current streak |
 |:---:|:---:|:---:|:---:|
-| 3 / 17 | 8 | 04 · Loops | 🔥 4 days |
+| 3 / 17 | 9 | 04 · Loops | 🔥 5 days |
 
 ## Exercises
 
@@ -20,6 +20,7 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 | 6 | 02 Dec 2026 | 03 · Conditions | Simple calculator (switch on char) | [03-calculator.cpp](03-conditions/03-calculator.cpp) |
 | 7 | 02 Dec 2026 | 04 · Loops | Loop basics (for, while, do-while) | [01-loop-basics.cpp](04-loops/01-loop-basics.cpp) |
 | 8 | 02 Dec 2026 | 04 · Loops | Multiplication table | [02-multiplication-table.cpp](04-loops/02-multiplication-table.cpp) |
+| 9 | 06 Dec 2026 | 04 · Loops | while, break, continue (digits) | [03-while-break-continue.cpp](04-loops/03-while-break-continue.cpp) |
 
 ## Roadmap
 
@@ -44,6 +45,6 @@ My daily C++ practice log: one lesson at a time, from the basics all the way to 
 ## How to run
 
 ```bash
-g++ 04-loops/02-multiplication-table.cpp -o app
+g++ 04-loops/03-while-break-continue.cpp -o app
 ./app        # Windows: .\app.exe
 ```
